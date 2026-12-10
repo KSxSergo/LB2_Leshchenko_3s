@@ -18,7 +18,7 @@ set(SRC_FILES # переменная с именами исходников
 
 include_directories(header)
 
-add_executable(${PROJECT_NAME} ${SRC_FILES}) # название итогого приложения и из чего его собирать
+add_executable(${PROJECT_NAME} ${SRC_FILES})
 
 install(TARGETS lb2 RUNTIME DESTINATION bin)
 
